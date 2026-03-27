@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+.env
+.env.*
+.venv/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+android/.gradle/
+android/app/build/

@@ -1,0 +1,686 @@
+{
+  "tasks": [
+    {
+      "id": "task-001",
+      "title": "缴纳本月水电费",
+      "category": "finance",
+      "status": "todo",
+      "priority": "high",
+      "dueDate": "2026-03-28",
+      "notes": "支付宝生活缴费",
+      "createdAt": "2026-03-24T02:00:00.000Z",
+      "updatedAt": "2026-03-24T02:00:00.000Z"
+    },
+    {
+      "id": "task-002",
+      "title": "给父母预约体检",
+      "category": "health",
+      "status": "todo",
+      "priority": "medium",
+      "dueDate": "2026-04-02",
+      "notes": "市人民医院体检中心",
+      "createdAt": "2026-03-23T03:00:00.000Z",
+      "updatedAt": "2026-03-23T03:00:00.000Z"
+    },
+    {
+      "id": "task-003",
+      "title": "提交上海出差报销",
+      "category": "travel",
+      "status": "todo",
+      "priority": "high",
+      "dueDate": "2026-03-27",
+      "notes": "发票已整理",
+      "createdAt": "2026-03-22T09:00:00.000Z",
+      "updatedAt": "2026-03-22T09:00:00.000Z"
+    },
+    {
+      "id": "task-004",
+      "title": "空调滤网清洗",
+      "category": "appliance",
+      "status": "done",
+      "priority": "low",
+      "dueDate": "2026-03-10",
+      "notes": "客厅+主卧完成",
+      "createdAt": "2026-03-08T07:00:00.000Z",
+      "updatedAt": "2026-03-10T10:00:00.000Z"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "019d2931-a7eb-7656-870c-9d450cddf8b4",
+      "type": "expense",
+      "category": "other",
+      "amount": 300,
+      "account": "cash",
+      "accountId": null,
+      "description": "记录支出300体检",
+      "date": "2026-03-26",
+      "source": "voice",
+      "createdAt": "2026-03-26T08:10:13.355Z"
+    },
+    {
+      "id": "019d2931-59b0-7646-8000-ff45d36f45b2",
+      "type": "expense",
+      "category": "food",
+      "amount": 55,
+      "account": "cash",
+      "accountId": null,
+      "description": "记录支出55买菜",
+      "date": "2026-03-26",
+      "source": "voice",
+      "createdAt": "2026-03-26T08:09:53.330Z"
+    },
+    {
+      "id": "019d292e-9290-7166-a0a5-8a5cfd1a467c",
+      "type": "expense",
+      "category": "shopping",
+      "amount": 128,
+      "account": "ICBC Debit",
+      "accountId": null,
+      "description": "Mock bank sync purchase",
+      "date": "2026-03-26",
+      "source": "sync",
+      "createdAt": "2026-03-26T08:06:51.283Z"
+    },
+    {
+      "id": "019d292e-9294-71a5-b8cf-8d500c9c5e39",
+      "type": "income",
+      "category": "investment",
+      "amount": 320,
+      "account": "ICBC Debit",
+      "accountId": null,
+      "description": "Mock fund income",
+      "date": "2026-03-26",
+      "source": "sync",
+      "createdAt": "2026-03-26T08:06:51.284Z"
+    },
+    {
+      "id": "019d291a-996e-73ba-a76c-4f398212f32d",
+      "type": "expense",
+      "category": "food",
+      "amount": 66,
+      "account": "cash",
+      "accountId": null,
+      "description": "记录支出66买菜",
+      "date": "2026-03-26",
+      "source": "voice",
+      "createdAt": "2026-03-26T07:45:02.319Z"
+    },
+    {
+      "id": "tx-202510-1",
+      "type": "income",
+      "category": "salary",
+      "amount": 12000,
+      "account": "招商银行卡",
+      "accountId": "acc-001",
+      "description": "10月工资",
+      "date": "2025-10-10",
+      "source": "manual",
+      "createdAt": "2025-10-10T01:00:00.000Z"
+    },
+    {
+      "id": "tx-202510-2",
+      "type": "expense",
+      "category": "food",
+      "amount": 2300,
+      "account": "招商银行卡",
+      "accountId": "acc-001",
+      "description": "家庭餐饮",
+      "date": "2025-10-18",
+      "source": "manual",
+      "createdAt": "2025-10-18T12:00:00.000Z"
+    },
+    {
+      "id": "tx-202511-1",
+      "type": "income",
+      "category": "salary",
+      "amount": 12000,
+      "account": "招商银行卡",
+      "accountId": "acc-001",
+      "description": "11月工资",
+      "date": "2025-11-10",
+      "source": "manual",
+      "createdAt": "2025-11-10T01:00:00.000Z"
+    },
+    {
+      "id": "tx-202511-2",
+      "type": "income",
+      "category": "bonus",
+      "amount": 2000,
+      "account": "招商银行卡",
+      "accountId": "acc-001",
+      "description": "项目奖金",
+      "date": "2025-11-15",
+      "source": "manual",
+      "createdAt": "2025-11-15T02:00:00.000Z"
+    },
+    {
+      "id": "tx-202512-1",
+      "type": "income",
+      "category": "salary",
+      "amount": 12000,
+      "account": "招商银行卡",
+      "accountId": "acc-001",
+      "description": "12月工资",
+      "date": "2025-12-10",
+      "source": "manual",
+      "createdAt": "2025-12-10T01:00:00.000Z"
+    },
+    {
+      "id": "tx-202601-1",
+      "type": "income",
+      "category": "salary",
+      "amount": 13000,
+      "account": "招商银行卡",
+      "accountId": "acc-001",
+      "description": "1月工资",
+      "date": "2026-01-10",
+      "source": "manual",
+      "createdAt": "2026-01-10T01:00:00.000Z"
+    },
+    {
+      "id": "tx-202602-1",
+      "type": "income",
+      "category": "salary",
+      "amount": 13000,
+      "account": "招商银行卡",
+      "accountId": "acc-001",
+      "description": "2月工资",
+      "date": "2026-02-10",
+      "source": "manual",
+      "createdAt": "2026-02-10T01:00:00.000Z"
+    },
+    {
+      "id": "tx-202603-1",
+      "type": "income",
+      "category": "salary",
+      "amount": 13000,
+      "account": "招商银行卡",
+      "accountId": "acc-001",
+      "description": "3月工资",
+      "date": "2026-03-10",
+      "source": "manual",
+      "createdAt": "2026-03-10T01:00:00.000Z"
+    },
+    {
+      "id": "tx-202603-2",
+      "type": "income",
+      "category": "investment",
+      "amount": 1200,
+      "account": "招商银行卡",
+      "accountId": "acc-001",
+      "description": "基金止盈",
+      "date": "2026-03-16",
+      "source": "manual",
+      "createdAt": "2026-03-16T01:00:00.000Z"
+    },
+    {
+      "id": "tx-202603-3",
+      "type": "expense",
+      "category": "food",
+      "amount": 2700,
+      "account": "招商银行卡",
+      "accountId": "acc-001",
+      "description": "家庭餐饮",
+      "date": "2026-03-12",
+      "source": "manual",
+      "createdAt": "2026-03-12T08:00:00.000Z"
+    },
+    {
+      "id": "tx-202603-4",
+      "type": "expense",
+      "category": "transport",
+      "amount": 1200,
+      "account": "支付宝",
+      "accountId": "acc-002",
+      "description": "通勤与网约车",
+      "date": "2026-03-18",
+      "source": "manual",
+      "createdAt": "2026-03-18T08:00:00.000Z"
+    },
+    {
+      "id": "tx-202603-5",
+      "type": "expense",
+      "category": "shopping",
+      "amount": 1900,
+      "account": "招商银行卡",
+      "accountId": "acc-001",
+      "description": "孩子春装",
+      "date": "2026-03-22",
+      "source": "manual",
+      "createdAt": "2026-03-22T08:00:00.000Z"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "acc-001",
+      "name": "招商银行卡",
+      "type": "debit",
+      "balance": 18000,
+      "currency": "CNY",
+      "institution": "招商银行",
+      "createdAt": "2025-09-01T01:00:00.000Z",
+      "updatedAt": "2026-03-25T01:00:00.000Z"
+    },
+    {
+      "id": "acc-002",
+      "name": "支付宝",
+      "type": "wallet",
+      "balance": 6200,
+      "currency": "CNY",
+      "institution": "支付宝",
+      "createdAt": "2025-09-01T01:00:00.000Z",
+      "updatedAt": "2026-03-25T01:00:00.000Z"
+    },
+    {
+      "id": "acc-003",
+      "name": "工商信用卡",
+      "type": "credit",
+      "balance": -2300,
+      "currency": "CNY",
+      "institution": "工商银行",
+      "createdAt": "2025-09-01T01:00:00.000Z",
+      "updatedAt": "2026-03-25T01:00:00.000Z"
+    }
+  ],
+  "investments": [
+    {
+      "id": "inv-001",
+      "name": "中证500指数基金",
+      "type": "fund",
+      "amount": 15000,
+      "currentValue": 16800,
+      "profitRate": 12,
+      "riskLevel": "medium",
+      "createdAt": "2025-08-01T01:00:00.000Z",
+      "updatedAt": "2026-03-25T01:00:00.000Z"
+    },
+    {
+      "id": "inv-002",
+      "name": "科技ETF",
+      "type": "stock",
+      "amount": 8000,
+      "currentValue": 7600,
+      "profitRate": -5,
+      "riskLevel": "high",
+      "createdAt": "2025-10-01T01:00:00.000Z",
+      "updatedAt": "2026-03-25T01:00:00.000Z"
+    }
+  ],
+  "insurances": [
+    {
+      "id": "ins-001",
+      "name": "家庭医疗险",
+      "company": "中国平安",
+      "premium": 3200,
+      "expiry": "2026-12-31",
+      "insured": "全家",
+      "status": "active",
+      "notes": "门急诊与住院保障",
+      "createdAt": "2025-01-01T01:00:00.000Z",
+      "updatedAt": "2026-03-25T01:00:00.000Z"
+    }
+  ],
+  "loans": [
+    {
+      "id": "loan-001",
+      "name": "借给表弟装修款",
+      "direction": "lend",
+      "amount": 20000,
+      "outstanding": 8000,
+      "date": "2025-08-10",
+      "status": "ongoing",
+      "notes": "每月归还 2000 元",
+      "createdAt": "2025-08-10T01:00:00.000Z",
+      "updatedAt": "2026-03-25T01:00:00.000Z"
+    }
+  ],
+  "healthMetrics": [
+    {
+      "id": "hm-003",
+      "member": "王先生",
+      "date": "2026-03-04",
+      "weight": 74.7,
+      "heartRate": 73,
+      "bloodPressure": "121/79",
+      "createdAt": "2026-03-04T01:00:00.000Z"
+    },
+    {
+      "id": "hm-004",
+      "member": "王先生",
+      "date": "2026-03-11",
+      "weight": 74.4,
+      "heartRate": 72,
+      "bloodPressure": "120/78",
+      "createdAt": "2026-03-11T01:00:00.000Z"
+    },
+    {
+      "id": "hm-005",
+      "member": "王先生",
+      "date": "2026-03-18",
+      "weight": 74.1,
+      "heartRate": 71,
+      "bloodPressure": "120/78",
+      "createdAt": "2026-03-18T01:00:00.000Z"
+    },
+    {
+      "id": "hm-006",
+      "member": "王先生",
+      "date": "2026-03-25",
+      "weight": 73.9,
+      "heartRate": 70,
+      "bloodPressure": "118/76",
+      "createdAt": "2026-03-25T01:00:00.000Z"
+    }
+  ],
+  "medicalRecords": [
+    {
+      "id": "mr-001",
+      "member": "李女士",
+      "date": "2026-01-15",
+      "hospital": "市人民医院",
+      "department": "呼吸科",
+      "diagnosis": "轻微支气管炎",
+      "doctor": "张医生",
+      "notes": "口服药 5 天",
+      "createdAt": "2026-01-15T03:00:00.000Z",
+      "updatedAt": "2026-01-15T03:00:00.000Z"
+    }
+  ],
+  "checkups": [
+    {
+      "id": "ck-001",
+      "member": "王先生",
+      "date": "2026-02-20",
+      "type": "年度体检",
+      "hospital": "体检中心A",
+      "result": "正常",
+      "notes": "血脂轻微偏高",
+      "createdAt": "2026-02-20T02:00:00.000Z",
+      "updatedAt": "2026-02-20T02:00:00.000Z"
+    }
+  ],
+  "fitnessPlans": [
+    {
+      "id": "fp-001",
+      "member": "王先生",
+      "plan": "晚间慢跑 5 公里",
+      "frequency": "每周三次",
+      "progress": 72,
+      "createdAt": "2026-01-05T01:00:00.000Z",
+      "updatedAt": "2026-03-25T01:00:00.000Z"
+    }
+  ],
+  "educationExpenses": [
+    {
+      "id": "edu-exp-001",
+      "date": "2025-11-03",
+      "category": "tuition",
+      "amount": 1500,
+      "description": "英语课月费",
+      "createdAt": "2025-11-03T01:00:00.000Z",
+      "updatedAt": "2025-11-03T01:00:00.000Z"
+    },
+    {
+      "id": "edu-exp-002",
+      "date": "2025-12-12",
+      "category": "books",
+      "amount": 520,
+      "description": "绘本采购",
+      "createdAt": "2025-12-12T01:00:00.000Z",
+      "updatedAt": "2025-12-12T01:00:00.000Z"
+    },
+    {
+      "id": "edu-exp-003",
+      "date": "2026-01-08",
+      "category": "activities",
+      "amount": 680,
+      "description": "科学营活动",
+      "createdAt": "2026-01-08T01:00:00.000Z",
+      "updatedAt": "2026-01-08T01:00:00.000Z"
+    },
+    {
+      "id": "edu-exp-004",
+      "date": "2026-03-03",
+      "category": "tuition",
+      "amount": 1800,
+      "description": "英语课月费",
+      "createdAt": "2026-03-03T01:00:00.000Z",
+      "updatedAt": "2026-03-03T01:00:00.000Z"
+    },
+    {
+      "id": "edu-exp-005",
+      "date": "2026-03-17",
+      "category": "activities",
+      "amount": 760,
+      "description": "机器人体验营",
+      "createdAt": "2026-03-17T01:00:00.000Z",
+      "updatedAt": "2026-03-17T01:00:00.000Z"
+    }
+  ],
+  "courses": [
+    {
+      "id": "course-001",
+      "name": "少儿英语启蒙",
+      "type": "language",
+      "cost": 1800,
+      "frequency": "每周二/四",
+      "progress": 68,
+      "createdAt": "2026-01-01T01:00:00.000Z",
+      "updatedAt": "2026-03-25T01:00:00.000Z"
+    }
+  ],
+  "books": [
+    {
+      "id": "book-001",
+      "title": "神奇校车系列",
+      "category": "科普",
+      "purchaseDate": "2026-03-09",
+      "price": 220,
+      "status": "todo",
+      "createdAt": "2026-03-09T01:00:00.000Z",
+      "updatedAt": "2026-03-09T01:00:00.000Z"
+    }
+  ],
+  "toys": [
+    {
+      "id": "toy-001",
+      "name": "乐高创意套装",
+      "category": "积木",
+      "purchaseDate": "2026-03-01",
+      "price": 399,
+      "condition": "good",
+      "createdAt": "2026-03-01T01:00:00.000Z",
+      "updatedAt": "2026-03-01T01:00:00.000Z"
+    }
+  ],
+  "educationEvents": [
+    {
+      "id": "ev-001",
+      "title": "幼儿园家长会",
+      "date": "2026-03-29",
+      "category": "校园",
+      "notes": "18:30 到场",
+      "priority": "high",
+      "createdAt": "2026-03-20T01:00:00.000Z",
+      "updatedAt": "2026-03-20T01:00:00.000Z"
+    }
+  ],
+  "trips": [
+    {
+      "id": "trip-001",
+      "title": "上海客户拜访",
+      "type": "business",
+      "startDate": "2026-03-30",
+      "endDate": "2026-04-01",
+      "destination": "上海",
+      "budget": 3600,
+      "actualCost": 0,
+      "status": "upcoming",
+      "notes": "高铁+两晚酒店",
+      "createdAt": "2026-03-22T01:00:00.000Z",
+      "updatedAt": "2026-03-22T01:00:00.000Z"
+    },
+    {
+      "id": "trip-002",
+      "title": "杭州业务会议",
+      "type": "business",
+      "startDate": "2026-02-12",
+      "endDate": "2026-02-14",
+      "destination": "杭州",
+      "budget": 2800,
+      "actualCost": 2510,
+      "status": "done",
+      "notes": "会议顺利完成",
+      "createdAt": "2026-02-10T01:00:00.000Z",
+      "updatedAt": "2026-02-15T01:00:00.000Z"
+    }
+  ],
+  "furnitureItems": [
+    {
+      "id": "fur-001",
+      "name": "客厅布艺沙发",
+      "category": "客厅",
+      "brand": "顾家家居",
+      "purchaseDate": "2023-05-20",
+      "price": 6800,
+      "warranty": "5年",
+      "status": "normal",
+      "createdAt": "2023-05-20T01:00:00.000Z",
+      "updatedAt": "2026-03-25T01:00:00.000Z"
+    }
+  ],
+  "applianceItems": [
+    {
+      "id": "app-001",
+      "name": "美的空调",
+      "category": "客厅",
+      "model": "KFR-35GW",
+      "purchaseDate": "2023-05-10",
+      "price": 4299,
+      "warranty": "3年",
+      "nextMaintenance": "2026-04-15",
+      "status": "normal",
+      "createdAt": "2023-05-10T01:00:00.000Z",
+      "updatedAt": "2026-03-25T01:00:00.000Z"
+    },
+    {
+      "id": "app-002",
+      "name": "沁园净水器",
+      "category": "厨房",
+      "model": "QY-RO-500",
+      "purchaseDate": "2024-10-01",
+      "price": 2899,
+      "warranty": "2年",
+      "nextMaintenance": "2026-05-10",
+      "status": "normal",
+      "createdAt": "2024-10-01T01:00:00.000Z",
+      "updatedAt": "2026-03-25T01:00:00.000Z"
+    }
+  ],
+  "maintenanceRecords": [
+    {
+      "id": "mt-001",
+      "item": "美的空调",
+      "type": "清洗",
+      "date": "2026-03-10",
+      "cost": 180,
+      "provider": "官方售后",
+      "notes": "清洗滤网与外机检查",
+      "createdAt": "2026-03-10T02:00:00.000Z",
+      "updatedAt": "2026-03-10T02:00:00.000Z"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "iv-001",
+      "item": "美的空调",
+      "seller": "京东自营",
+      "date": "2023-05-10",
+      "amount": 4299,
+      "invoiceNo": "JD20230510001",
+      "type": "electronic",
+      "createdAt": "2023-05-10T01:30:00.000Z",
+      "updatedAt": "2023-05-10T01:30:00.000Z"
+    },
+    {
+      "id": "iv-002",
+      "item": "沁园净水器",
+      "seller": "天猫旗舰店",
+      "date": "2024-10-01",
+      "amount": 2899,
+      "invoiceNo": "TM20241001003",
+      "type": "electronic",
+      "createdAt": "2024-10-01T01:30:00.000Z",
+      "updatedAt": "2024-10-01T01:30:00.000Z"
+    }
+  ],
+  "knowledgeArticles": [
+    {
+      "id": "kb-001",
+      "scene": "财务管理",
+      "title": "家庭月度预算如何制定",
+      "content": "建议将家庭收入按固定支出、弹性支出、储蓄投资三部分拆分，先保证固定支出，再控制弹性支出比例。",
+      "tags": [
+        "预算",
+        "收支",
+        "储蓄"
+      ],
+      "createdAt": "2026-03-20T01:00:00.000Z"
+    },
+    {
+      "id": "kb-002",
+      "scene": "出差管理",
+      "title": "差旅预算超支预警策略",
+      "content": "在出发前设置预算上限，住宿和交通分别设置阈值；行程中每次报销后自动回写，接近阈值时提醒。",
+      "tags": [
+        "出差",
+        "预算",
+        "预警"
+      ],
+      "createdAt": "2026-03-17T01:00:00.000Z"
+    }
+  ],
+  "reminders": [
+    {
+      "id": "rem-001",
+      "title": "提交本月差旅报销",
+      "content": "请在周五前提交上海出差报销单",
+      "date": "2026-03-27",
+      "remindAt": "2026-03-27T01:00:00.000Z",
+      "type": "warning",
+      "channel": "system",
+      "spokenAt": "2026-03-27T04:22:14.590Z",
+      "createdAt": "2026-03-25T01:00:00.000Z",
+      "updatedAt": "2026-03-27T04:22:14.590Z"
+    },
+    {
+      "id": "rem-002",
+      "title": "给父母预约体检",
+      "content": "预约下周体检，优先上午时段",
+      "date": "2026-04-02",
+      "remindAt": "2026-04-02T01:00:00.000Z",
+      "type": "info",
+      "channel": "system",
+      "spokenAt": null,
+      "createdAt": "2026-03-25T01:00:00.000Z",
+      "updatedAt": "2026-03-25T01:00:00.000Z"
+    }
+  ],
+  "syncLogs": [
+    {
+      "id": "019d292e-9294-71a5-b8cf-924a5c62ddf0",
+      "provider": "mock-bank",
+      "status": "success",
+      "createdAt": "2026-03-26T08:06:51.279Z",
+      "count": 2
+    },
+    {
+      "id": "sync-001",
+      "provider": "mock-bank",
+      "status": "success",
+      "createdAt": "2026-03-21T02:00:00.000Z",
+      "count": 2
+    }
+  ]
+}
